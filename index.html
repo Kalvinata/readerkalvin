@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reader Kalvin — Your Favorite Manga Store</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand" href="index.html">
+      <img src="images/Logo.jpg" alt="Reader Kalvin"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+      <div class="logo-fallback" style="display:none;"><i class="bi bi-book-half"></i></div>
+      Reader Kalvin
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#marketplace">Marketplace</a></li>
+        <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3">
+        <a href="cart.html" class="nav-cart-icon">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <a href="#" class="btn-nav-login">Login</a><!-- GANTI DENGAN LINK LOGIN ASLI -->
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO BANNER
+============================================================ -->
+<section id="hero">
+  <!-- Atmospheric background layers -->
+  <div class="hero-bg-fallback"></div>
+  <img class="hero-bg-img" src="images/banner1.jpg" alt="Hero Banner"
+       onerror="this.style.display='none';" />
+  <div class="hero-overlay"></div>
+
+  <!-- Two-column layout -->
+  <div class="hero-content">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- LEFT: Text content -->
+        <div class="col-12 col-md-7">
+          <p class="hero-eyebrow mb-3">Manga Legal &nbsp;·&nbsp; Terpercaya &nbsp;·&nbsp; Terlengkap</p>
+          <h1 class="hero-title mb-3">
+            Reader<em>Kalvin</em>
+          </h1>
+          <p class="hero-subtitle mb-4">
+            Your Favorite Manga Store. Koleksi manga premium dari seluruh dunia, dikirim langsung ke pintu rumahmu.
+          </p>
+          <div class="hero-btns">
+            <a href="products.html" class="btn-primary-mk">Shop Now</a>
+            <a href="#preview-products" class="btn-ghost-mk">Explore Collection</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Premium branding frame -->
+        <div class="col-md-5 hero-frame-col">
+          <div class="hero-frame">
+
+            <!-- Logo -->
+            <img class="hero-frame-logo"
+                 src="images/Logo.jpg" alt="Reader Kalvin"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="hero-frame-logo-fallback" style="display:none;">
+              <i class="bi bi-book-half"></i>
+            </div>
+
+            <!-- Brand name -->
+            <div class="hero-frame-brand">
+              <span class="hero-frame-brand-name">Reader Kalvin</span>
+              <span class="hero-frame-brand-sub">Premium Manga Collection</span>
+            </div>
+
+            <!-- Divider -->
+            <div class="hero-frame-divider"></div>
+
+            <!-- Stats -->
+            <div class="hero-frame-stats">
+              <div class="hero-frame-stat">
+                <span class="hero-frame-stat-num">20+</span>
+                <span class="hero-frame-stat-label">Judul</span>
+              </div>
+              <div class="hero-frame-stat">
+                <span class="hero-frame-stat-num">5K+</span>
+                <span class="hero-frame-stat-label">Pembeli</span>
+              </div>
+              <div class="hero-frame-stat">
+                <span class="hero-frame-stat-num">4.9</span>
+                <span class="hero-frame-stat-label">Rating</span>
+              </div>
+            </div>
+
+            <!-- Badge -->
+            <div class="hero-frame-badge">
+              <i class="bi bi-patch-check-fill"></i>
+              Manga Legal Berlisensi
+            </div>
+
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div><!-- /container -->
+  </div><!-- /hero-content -->
+</section>
+
+<!-- ============================================================
+     FEATURE SECTION
+============================================================ -->
+<section id="features">
+  <div class="container">
+    <div class="row g-3">
+
+      <div class="col-12 col-md-4">
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <i class="bi bi-patch-check-fill"></i>
+          </div>
+          <h3 class="feature-title">Legal Manga</h3>
+          <p class="feature-text">
+            Semua manga berlisensi resmi. Dukung mangaka favoritmu dan industri kreatif Jepang dengan membeli asli.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <i class="bi bi-lightning-charge-fill"></i>
+          </div>
+          <h3 class="feature-title">Fast Delivery</h3>
+          <p class="feature-text">
+            Pengiriman ekspres ke seluruh Indonesia. Dikemas dengan aman agar manga tiba dalam kondisi sempurna.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <i class="bi bi-collection-fill"></i>
+          </div>
+          <h3 class="feature-title">Best Collection</h3>
+          <p class="feature-text">
+            Lebih dari 20 judul pilihan dari genre Shonen, Shojo, Seinen, hingga Josei. Selalu update koleksi baru.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PREVIEW PRODUCT SECTION (8 produk)
+============================================================ -->
+<section id="preview-products" class="section-gap">
+  <div class="container">
+
+    <span class="section-eyebrow">Koleksi Terpilih</span>
+    <h2 class="section-title">Popular <span>Manga</span> Collection</h2>
+    <div class="divider-maroon"></div>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+
+      <!-- 1. Attack on Titan -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/attackontitan.jpg" alt="Attack on Titan"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-bestseller">Best Seller</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Shonen · Action</p>
+            <h5 class="manga-name">Attack on Titan</h5>
+            <p class="manga-price">Rp 89.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (341)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Berserk -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/beserk.jpg" alt="Berserk"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-bestseller">Best Seller</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Seinen · Dark Fantasy</p>
+            <h5 class="manga-name">Berserk</h5>
+            <p class="manga-price">Rp 110.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (512)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Frieren -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/frieren.jpg" alt="Frieren"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-new">New</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Shonen · Fantasy</p>
+            <h5 class="manga-name">Frieren</h5>
+            <p class="manga-price">Rp 85.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (289)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Hunter x Hunter -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/hxh.jpg" alt="Hunter x Hunter"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-bestseller">Best Seller</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Shonen · Adventure</p>
+            <h5 class="manga-name">Hunter x Hunter</h5>
+            <p class="manga-price">Rp 92.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (430)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Vagabond -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/vagabond.jpg" alt="Vagabond"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-bestseller">Best Seller</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Seinen · Historical</p>
+            <h5 class="manga-name">Vagabond</h5>
+            <p class="manga-price">Rp 115.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (520)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Monster -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/monster.jpg" alt="Monster"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-bestseller">Best Seller</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Seinen · Thriller</p>
+            <h5 class="manga-name">Monster</h5>
+            <p class="manga-price">Rp 98.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (490)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Nana -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/nana.jpg" alt="Nana"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-bestseller">Best Seller</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Josei · Drama</p>
+            <h5 class="manga-name">Nana</h5>
+            <p class="manga-price">Rp 84.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (360)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Vinland Saga -->
+      <div class="col">
+        <div class="manga-card">
+          <div class="manga-img-wrap">
+            <img src="images/vinlandsaga.jpg" alt="Vinland Saga"
+                 onerror="this.parentNode.innerHTML='<div class=\'manga-img-placeholder\'><i class=\'bi bi-book\'></i><span>No Image</span></div>'" />
+            <span class="manga-badge badge-new">New</span>
+          </div>
+          <div class="manga-body">
+            <p class="manga-genre">Seinen · Historical</p>
+            <h5 class="manga-name">Vinland Saga</h5>
+            <p class="manga-price">Rp 97.000</p>
+            <div class="manga-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i><span>5.0 (445)</span>
+            </div>
+            <a href="products.html" class="btn-card-action">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- See More Button -->
+    <div class="text-center mt-5">
+      <a href="products.html" class="btn-see-more">
+        <i class="bi bi-grid me-2"></i>See More Products
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PROMOTION BANNER SECTION
+============================================================ -->
+<section id="promotions" class="section-alt section-gap">
+  <div class="container">
+
+    <span class="section-eyebrow">Special Deals</span>
+    <h2 class="section-title">Special <span>Promotion</span></h2>
+    <div class="divider-maroon"></div>
+
+    <div class="row g-4">
+
+      <!-- Promo 1 — Weekly Discount -->
+      <div class="col-12 col-md-4">
+        <div class="promo-card">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1a0505,#3a0a0a);display:flex;align-items:center;justify-content:center;">
+            <i class="bi bi-percent" style="font-size:5rem;color:rgba(122,28,28,0.12);"></i>
+          </div>
+          <img src="images/banner1.jpg" alt="Weekly Discount"
+               onerror="this.style.display='none';" />
+          <div class="promo-overlay"></div>
+          <div class="promo-content">
+            <span class="promo-tag">Limited Time</span>
+            <h4 class="promo-title">Weekly Discount</h4>
+            <p class="promo-desc">Diskon hingga 40% untuk manga pilihan minggu ini.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promo 2 — New Arrival -->
+      <div class="col-12 col-md-4">
+        <div class="promo-card">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#051a1a,#0a3a2a);display:flex;align-items:center;justify-content:center;">
+            <i class="bi bi-stars" style="font-size:5rem;color:rgba(28,122,80,0.12);"></i>
+          </div>
+          <img src="images/banner2.jpg" alt="New Arrival"
+               onerror="this.style.display='none';" />
+          <div class="promo-overlay"></div>
+          <div class="promo-content">
+            <span class="promo-tag">Just Arrived</span>
+            <h4 class="promo-title">New Arrival</h4>
+            <p class="promo-desc">Koleksi manga terbaru — dapatkan sebelum kehabisan!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promo 3 — Best Seller -->
+      <div class="col-12 col-md-4">
+        <div class="promo-card">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1a1505,#3a2a0a);display:flex;align-items:center;justify-content:center;">
+            <i class="bi bi-trophy" style="font-size:5rem;color:rgba(122,100,28,0.12);"></i>
+          </div>
+          <img src="images/banner3.jpg" alt="Best Seller Manga"
+               onerror="this.style.display='none';" />
+          <div class="promo-overlay"></div>
+          <div class="promo-content">
+            <span class="promo-tag">Top Picks</span>
+            <h4 class="promo-title">Best Seller Manga</h4>
+            <p class="promo-desc">Manga terlaris dengan rating tertinggi dari para pembaca.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MARKETPLACE SECTION
+============================================================ -->
+<section id="marketplace" class="section-gap">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <span class="section-eyebrow">Temukan Kami Di</span>
+      <h2 class="section-title">Available On <span>Marketplace</span></h2>
+      <div class="divider-maroon center"></div>
+    </div>
+
+    <div class="row justify-content-center g-4">
+
+      <!-- Shopee -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <!-- GANTI DENGAN LINK SHOPEE ASLI -->
+        <a href="#" class="market-card">
+          <div class="market-icon-wrap shopee-wrap">
+            <i class="bi bi-bag-heart-fill"></i>
+          </div>
+          <h4 class="market-name">Shopee</h4>
+          <p class="market-desc">@ReaderKalvin.official<br />Gratis ongkir setiap hari!</p>
+        </a>
+      </div>
+
+      <!-- Tokopedia -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <!-- GANTI DENGAN LINK TOKOPEDIA ASLI -->
+        <a href="#" class="market-card">
+          <div class="market-icon-wrap tokped-wrap">
+            <i class="bi bi-shop-window"></i>
+          </div>
+          <h4 class="market-name">Tokopedia</h4>
+          <p class="market-desc">@ReaderKalvin<br />Cashback & voucher eksklusif</p>
+        </a>
+      </div>
+
+      <!-- TikTok Shop -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <!-- GANTI DENGAN LINK TIKTOK SHOP ASLI -->
+        <a href="#" class="market-card">
+          <div class="market-icon-wrap tiktok-wrap">
+            <i class="bi bi-tiktok"></i>
+          </div>
+          <h4 class="market-name">TikTok Shop</h4>
+          <p class="market-desc">@readerkalvin<br />Live shopping setiap minggu</p>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer id="footer">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Brand Column -->
+      <div class="col-12 col-md-4">
+        <div class="footer-brand-row">
+          <img src="images/Logo.jpg" alt="Reader Kalvin" class="footer-logo"
+               onerror="this.style.display='none';" />
+          <span class="footer-brand-name">Reader Kalvin</span>
+        </div>
+        <p class="footer-tagline">Your Favorite Manga Store.<br />Legal · Curated · Delivered.</p>
+
+        <!-- Social Media Links -->
+        <div class="footer-social">
+          <!-- GANTI DENGAN LINK INSTAGRAM ASLI -->
+          <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <!-- GANTI DENGAN LINK FACEBOOK ASLI -->
+          <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <!-- GANTI DENGAN LINK TWITTER/X ASLI -->
+          <a href="#" title="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+          <!-- GANTI DENGAN LINK WHATSAPP ASLI -->
+          <a href="#" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-md-2">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="#marketplace">Marketplace</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Genre -->
+      <div class="col-6 col-md-2">
+        <h6 class="footer-heading">Genre</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">Shonen</a></li>
+          <li><a href="products.html">Shojo</a></li>
+          <li><a href="products.html">Seinen</a></li>
+          <li><a href="products.html">Josei</a></li>
+          <li><a href="products.html">Isekai</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Payment -->
+      <div class="col-12 col-md-4">
+        <h6 class="footer-heading">Hubungi Kami</h6>
+        <ul class="footer-links mb-3">
+          <!-- GANTI DENGAN EMAIL ASLI -->
+          <li><a href="mailto:hello@readerkalvin.id"><i class="bi bi-envelope me-2 text-maroon"></i>hello@readerkalvin.id</a></li>
+          <!-- GANTI DENGAN NOMOR WHATSAPP ASLI -->
+          <li><a href="#"><i class="bi bi-whatsapp me-2 text-maroon"></i>+62 812-3456-7890</a></li>
+          <!-- GANTI DENGAN AKUN INSTAGRAM ASLI -->
+          <li><a href="#"><i class="bi bi-instagram me-2 text-maroon"></i>@readerkalvin</a></li>
+        </ul>
+
+        <h6 class="footer-heading">Pembayaran</h6>
+        <img src="images/payment.png" alt="Payment Methods" class="payment-img"
+             onerror="this.style.display='none';
+               const d=document.createElement('div');
+               d.className='payment-fallback';
+               d.innerHTML='Transfer Bank · QRIS · GoPay · OVO · Dana · ShopeePay';
+               this.parentNode.appendChild(d);" />
+      </div>
+
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="footer-copy mb-0">&copy; 2024 Reader Kalvin. All rights reserved.</p>
+      <p class="footer-copy mb-0">
+        Dibuat dengan <i class="bi bi-heart-fill text-maroon"></i> untuk pecinta manga Indonesia.
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Navbar scroll effect -->
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+</script>
+
+</body>
+</html>
